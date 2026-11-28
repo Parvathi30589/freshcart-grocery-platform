@@ -1,0 +1,3 @@
+# Only user-service reads this file.
+app:
+  admin-registration-code: ${ADMIN_SIGNUP_CODE:FRESHCART-ADMIN-2026}
