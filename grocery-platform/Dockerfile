@@ -4,7 +4,7 @@ WORKDIR /workspace
 
 COPY . .
 
-RUN mvn -pl eureka-server -am clean package -DskipTests
+RUN mvn -f eureka-server/pom.xml clean package -DskipTests
 
 FROM eclipse-temurin:17-jre
 
